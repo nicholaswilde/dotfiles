@@ -119,6 +119,11 @@ if command_exists hbx; then
   source <(hbx completions bash)
 fi
 
+if command_exists circuithub; then
+  # shellcheck source=/dev/null
+  source <(circuithub completion bash)
+fi
+
 # pnpm end
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
 
